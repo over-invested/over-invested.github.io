@@ -1,27 +1,55 @@
 Privacy Policy for Time Stamper
 
 Developer: Over-Invested
-Last Updated: 2-Dec-2026
+Last Updated: 6-Dec-2026
 
 This privacy policy explains what happens to your information when you use the Time Stamper app for Android (my.overinvested.mytimestampprogram).
 
 Summary:
-Time Stamper does not collect, transmit or sell any personal information. Everything you record stays on your phone unless you choose to share it.
+Time Stamper does not collect, transmit or sell any personal information. Everything you record, including photos and video clips, stays on your phone unless you choose to share it.
 
 Information the App Stores:
 - The timestamps you record by pressing the buttons (date and time)
 - Notes you add to timestamps
-- Your settings: button names and colours, "keep screen on" and "record with volume buttons"
+- Past sessions you keep in History
+- Photos and short video clips, only if you turn on "Take a photo" or "Save a replay clip" for a button, or add a photo to a record
+- Your settings: the activity you chose, button names and colours, photo and replay options, remote-control buttons, reminders, "keep screen on", "keep working with the screen off" and sound options
+
+Camera:
+- The app asks for camera permission only when you turn on photos or replay clips for a button
+- While a photo or replay button is on, the camera view is shown on the main screen
+- For replay clips, the app keeps the last few seconds of video in the phone's memory and constantly overwrites it. Nothing is saved to storage unless you press a button set to save a clip, and then only that short clip is saved
+- Replay clips have no sound. The app does not use the microphone
 
 Where Your Information Is Kept:
-- All of the above is stored only on your device, in the app's private storage
-- The app has no internet permission and does not send data to any server, including ours
-- Android backup is turned off for this app, so your records are not copied to Google Drive or to another phone
+- Timestamps, notes, photos and clips are stored on your device, in the app's private storage
+- If "Also save to the phone's gallery" is on, a copy of each photo is saved in Pictures/Time Stamper and each clip in Movies/Time Stamper on your phone. Those copies are yours to keep or delete, and other apps you use, such as your gallery or photo backup app, may be able to see them
+- The app does not send your records, photos or clips to any server, including ours. Tips connect to Google Play only when you open the Support page
+- Android backup is turned off for this app, so your records are not copied to Google Drive or to another phone by the app
+- "Save a backup" (Settings → Backup & restore) writes one file with your records, History, settings, photos and clips to a place you choose, such as your phone's storage or Google Drive. The app only writes it where you pick; what happens to it there is up to you and that service
+
+Bluetooth Remotes:
+- If you use a Bluetooth remote or the volume buttons, the app only reads which button was pressed. It does not connect to, scan for or collect information about Bluetooth devices
+- With "Keep working with the screen off" on, the app shows a notification with your timer and buttons and keeps reading remote buttons while the screen is off, until you turn it off
+
+Wear OS Watch:
+- If you use the Time Stamper watch app, the button you tapped and the time are sent from your watch to your phone, and the button names, colours and timer status are sent back, using Google Play services on your own devices. This normally goes directly between them over Bluetooth or Wi-Fi; Google Play services may relay it through Google's servers when they're not near each other
+
+Reminders and Notifications:
+- Reminders you set on a button are shown as notifications on your phone. They are scheduled on the phone and nothing is sent anywhere
+- "Say the button" uses your phone's own text-to-speech engine to speak button names
 
 Sharing:
 - Your records leave your device only when you tap "Email records" or "Share"
-- The app then creates a CSV file and hands it, together with a text summary, to the email or sharing app you choose. Nothing is sent until you send it from that app
+- The app then creates a CSV file and hands it, together with a text summary, statistics, and your photos and clips (where they fit in an email), to the email or sharing app you choose. Nothing is sent until you send it from that app
 - After that, the information is handled by the app and service you chose, under their own privacy policy
+
+Optional Tips:
+- The "Support Time Stamper" page lets you leave an optional tip through Google Play. No feature depends on it
+- Payment is handled entirely by Google Play under Google's privacy policy. We never see your card or payment details; Google tells us only that a tip was made (order details such as the amount and date)
+
+Feedback:
+- "Send feedback" opens your own email app with our address filled in, plus the app version, Android version and phone model so we can help. Nothing is sent unless you press Send
 
 Third-Party Services:
 - The app contains no advertising, analytics, crash reporting or tracking of any kind
@@ -29,9 +57,11 @@ Third-Party Services:
 - Google Play may collect information about app downloads and installs, and may check that the app was installed from Google Play, under Google's own privacy policy. We do not receive any personal information from this
 
 Your Control Over Your Data:
-- Tap any record to change its note or delete it
-- Tap "Reset" to delete all records
-- Uninstalling the app deletes all of its data from your device
+- Tap any record to change its note, remove its photo or delete it
+- "Start a new session" moves your records to History; in History you can delete any session
+- "Save a backup" and "Restore from a backup" are only done when you choose them
+- Turn off photos and replay clips for any button in Settings, or remove camera permission in your phone's settings
+- Uninstalling the app deletes all of its data from your device. Copies saved to your gallery stay until you delete them
 
 Children:
 The app does not knowingly collect information from anyone, including children under 13.
