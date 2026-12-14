@@ -1,16 +1,18 @@
 Privacy Policy for Time Stamper
 
 Developer: Over-Invested
-Last Updated: 6-Dec-2026
+Last Updated: 14-Dec-2026
 
 This privacy policy explains what happens to your information when you use the Time Stamper app for Android (my.overinvested.mytimestampprogram).
 
 Summary:
-Time Stamper does not collect, transmit or sell any personal information. Everything you record, including photos and video clips, stays on your phone unless you choose to share it.
+Time Stamper does not collect, transmit or sell any personal information. Everything you record, including photos, video clips and locations, stays on your phone unless you choose to share it.
 
 Information the App Stores:
 - The timestamps you record by pressing the buttons (date and time)
 - Notes you add to timestamps
+- The place each press was made, only if you turn on "Tag presses with location"
+- For "Auto by speed", the distance and average and top speed of each drive, only if you turn on "Note each drive's distance and speeds"
 - Past sessions you keep in History
 - Photos and short video clips, only if you turn on "Take a photo" or "Save a replay clip" for a button, or add a photo to a record
 - Your settings: the activity you chose, button names and colours, photo and replay options, remote-control buttons, reminders, "keep screen on", "keep working with the screen off" and sound options
@@ -21,6 +23,16 @@ Camera:
 - For replay clips, the app keeps the last few seconds of video in the phone's memory and constantly overwrites it. Nothing is saved to storage unless you press a button set to save a clip, and then only that short clip is saved
 - Replay clips have no sound. The app does not use the microphone
 
+Location:
+- The app asks for location permission only when you turn on "Auto by speed" or "Tag presses with location". Both are off unless you turn them on, and you can turn them off at any time in Settings → Hands-free & remotes
+- "Auto by speed" (Commute activity) reads your speed from the phone's GPS while a session you started is running, to log a press when the car stops and starts. It keeps working with the screen off or another app open, and a notification shows while it does. It stops when you tap Arrived or Stop, and GPS rests while you're parked
+- Speed readings are used on the phone and then discarded. Your route is not recorded
+- "Tag presses with location" saves the place of each press with that record on your phone, so you can see them on a map
+- Locations are never sent to us or anyone else. They leave your phone only if you email or share your records yourself, or include them in a backup you save
+
+Motion:
+- "Shake to log" and "Auto by speed" use the phone's motion sensor to notice a shake or whether the phone is moving. These readings are used on the phone and not stored
+
 Where Your Information Is Kept:
 - Timestamps, notes, photos and clips are stored on your device, in the app's private storage
 - If "Also save to the phone's gallery" is on, a copy of each photo is saved in Pictures/Time Stamper and each clip in Movies/Time Stamper on your phone. Those copies are yours to keep or delete, and other apps you use, such as your gallery or photo backup app, may be able to see them
@@ -30,18 +42,19 @@ Where Your Information Is Kept:
 
 Bluetooth Remotes:
 - If you use a Bluetooth remote or the volume buttons, the app only reads which button was pressed. It does not connect to, scan for or collect information about Bluetooth devices
-- With "Keep working with the screen off" on, the app shows a notification with your timer and buttons and keeps reading remote buttons while the screen is off, until you turn it off
+- With "Keep working with the screen off" on (Auto, the default, turns it on only while a session is running and a watch, remote, shake or Auto by speed is set up), the app shows a notification with your timer and buttons and keeps listening for presses while the screen is off, until the session ends or you turn it off
 
 Wear OS Watch:
 - If you use the Time Stamper watch app, the button you tapped and the time are sent from your watch to your phone, and the button names, colours and timer status are sent back, using Google Play services on your own devices. This normally goes directly between them over Bluetooth or Wi-Fi; Google Play services may relay it through Google's servers when they're not near each other
 
 Reminders and Notifications:
 - Reminders you set on a button are shown as notifications on your phone. They are scheduled on the phone and nothing is sent anywhere
+- If a trip has been parked for a long time, the app may ask "Still on your trip?" in a notification. This is decided on the phone
 - "Say the button" uses your phone's own text-to-speech engine to speak button names
 
 Sharing:
 - Your records leave your device only when you tap "Email records" or "Share"
-- The app then creates a CSV file and hands it, together with a text summary, statistics, and your photos and clips (where they fit in an email), to the email or sharing app you choose. Nothing is sent until you send it from that app
+- The app then creates a CSV file and hands it, together with a text summary, statistics, any locations you tagged, and your photos and clips (where they fit in an email), to the email or sharing app you choose. Nothing is sent until you send it from that app
 - After that, the information is handled by the app and service you chose, under their own privacy policy
 
 Optional Tips:
@@ -61,6 +74,7 @@ Your Control Over Your Data:
 - "Start a new session" moves your records to History; in History you can delete any session
 - "Save a backup" and "Restore from a backup" are only done when you choose them
 - Turn off photos and replay clips for any button in Settings, or remove camera permission in your phone's settings
+- Turn off "Auto by speed" and "Tag presses with location", or remove location permission in your phone's settings
 - Uninstalling the app deletes all of its data from your device. Copies saved to your gallery stay until you delete them
 
 Children:
